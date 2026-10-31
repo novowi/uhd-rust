@@ -1,3 +1,7 @@
+# 0.1.4 - 2026-10-31
+
+* Update bindgen to 0.69.5 to remove vulnerable shlex and atty dependencies.
+
 # 0.1.3 - 2024-08-13
 
 * Updated build script to make uhd-sys compile on Apple Silicon macOS devices

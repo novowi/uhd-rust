@@ -1,4 +1,6 @@
-# Unreleased
+# 0.3.1 - 2026-10-31
+
+* Use uhd-sys 0.1.4 with updated binding generation dependencies.
 
 # [0.3.0](https://github.com/samcrow/uhd-rust/tree/uhd-v0.3.0) - 2024-05-17
 

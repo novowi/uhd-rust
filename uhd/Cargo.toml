@@ -1,6 +1,6 @@
 [package]
 name = "uhd"
-version = "0.3.0"
+version = "0.3.1"
 authors = ["Sam Crow <scrow@eng.ucsd.edu>"]
 edition = "2018"
 description = "Bindings to the UHD (USRP Hardware Driver) library, which provides support for Ettus Research / National Instruments Universal Software Radio Peripheral devices"
@@ -17,7 +17,7 @@ thiserror = "1.0.24"
 anyhow = "1.0.39"
 
 [dependencies.uhd-sys]
-version = "0.1.3"
+version = "0.1.4"
 path = "../uhd-sys"
 
 [dev-dependencies]
